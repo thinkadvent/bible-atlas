@@ -1,13 +1,19 @@
 # 圣经历史地图集
 
+[在线打开地图集](https://thinkadvent.github.io/bible-atlas/)
+
 这份中文互动地图集支持按圣经书卷和章节查找地点、逐站阅读旅程，以及浏览人物志、地点志和故事集。
 
 ## 使用方法
 
-下载并解压仓库，用浏览器打开 [index.html](bible_atlas_portable_1_1/index.html)。当前版本为已打包的便携版，脚本和样式内嵌在页面中，无需安装依赖。仓库未包含原始开发工程或构建脚本。
+下载并解压仓库，用浏览器打开 [index.html](docs/index.html)。当前版本为已打包的便携版，脚本和样式内嵌在页面中，无需安装依赖。仓库未包含原始开发工程或构建脚本。
 
 拖动地图平移，用滚轮或双指缩放。通过图层按钮切换地名、路线和历史疆域。数字标记表示叙事顺序，红色虚线表示行程方向。历史疆域和有争议的地点仅供参考。
 
 ## 资料与许可
 
-地理资料来源见应用内的「资料及授权」。[字体许可目录](bible_atlas_portable_1_1/licenses/) 收录 Geist、Noto Sans SC 和 Noto Serif SC 的许可文件。
+地理资料来源见应用内的「资料及授权」。[字体许可目录](docs/licenses/) 收录 Geist、Noto Sans SC 和 Noto Serif SC 的许可文件。
+
+## 发布
+
+GitHub Pages 自动发布 `main` 分支的 `docs/` 目录。更新便携版时，请保留 `docs/index.html` 作为入口。

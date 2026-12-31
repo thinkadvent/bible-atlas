@@ -1,0 +1,95 @@
+.itinerary.era-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.era-panel header,
+.era-panel header button,
+.era-panel article > button {
+  display: flex;
+  align-items: center;
+}
+.era-panel header {
+  flex: none;
+  gap: 8px;
+  padding: 6px 10px 6px var(--inset);
+  color: var(--pine);
+  border-bottom: 1px solid var(--rule);
+}
+.era-panel header button {
+  justify-content: center;
+  min-height: 41px;
+  min-width: 39px;
+  border-radius: 7px;
+}
+.era-panel header h1 {
+  margin-right: auto;
+  font: 800 clamp(16px, 1.36vw, 20px)/1.45 var(--song);
+}
+.era-panel article {
+  flex: 1;
+  overflow-y: auto;
+  position: relative;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding: 18px var(--inset);
+  line-height: 1.85;
+}
+.era-panel article small {
+  display: block;
+  font: 400 12px/1.7 var(--font-sans);
+  color: var(--muted-ink);
+}
+.era-panel .era-date {
+  font-weight: 600;
+  color: var(--rust);
+  font-size: 14px;
+}
+.era-panel article p {
+  margin: 10px 0;
+}
+.era-panel article > button {
+  color: var(--teal);
+  gap: 8px;
+  text-align: left;
+  font-size: 14px;
+  min-height: 43px;
+  padding-block: 7px;
+}
+.era-panel .era-story {
+  border-top: 1px solid var(--rule);
+  margin-top: 12px;
+  padding-top: 10px;
+}
+.era-story strong {
+  display: block;
+}
+.era-panel .playback {
+  justify-content: space-between;
+  gap: 4px;
+  white-space: nowrap;
+}
+.era-panel .playback button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  font-size: 14px;
+  padding-inline: 12px;
+}
+.era-panel .playback span {
+  color: var(--muted-ink);
+  font-size: 13px;
+}
+@media (max-width: 360px), (max-height: 540px) {
+  .era-panel .playback button {
+    padding-inline: 5px;
+    font-size: 13px;
+  }
+  .era-panel .playback button svg {
+    width: 14px;
+  }
+  .era-panel .playback span {
+    font-size: 12px;
+  }
+}

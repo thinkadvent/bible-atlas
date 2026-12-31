@@ -1,0 +1,302 @@
+.profile-citations {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 3px 9px;
+  vertical-align: middle;
+  max-width: 100%;
+}
+.profile-citations button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 36px;
+  color: var(--rust);
+  text-align: left;
+  font-size: 13px;
+  font-weight: 550;
+  overflow-wrap: anywhere;
+}
+.profile-citations button:hover { text-decoration: underline; }
+.profile-citations svg { width: 15px; height: 15px; }
+
+/* The same controls work in the narrow reader and the desktop dialog. */
+.profile-actions {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.profile-actions .jump-book {
+  margin: 0;
+  min-height: 44px;
+  width: auto;
+  max-width: 100%;
+  flex: 1 0 auto;
+  text-align: left;
+}
+.profile-actions .relationship-toggle {
+  color: var(--teal);
+  background: #e7f0e9;
+}
+.profile-actions .jump-book:hover { box-shadow: inset 0 0 0 1px currentColor; }
+.relationship-toggle[aria-expanded=true] svg:last-child { transform: rotate(180deg); }
+.relationship-panel {
+  margin-top: 8px;
+  padding: 8px 14px 12px;
+  border: 1px solid #c8d9cd;
+  border-radius: 10px;
+  background: #f7faf5;
+  font-size: 14px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.relationship-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+.relationship-swap {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  display: grid;
+  place-items: center;
+  margin-left: 8px;
+  width: 40px;
+  height: 42px;
+  color: var(--teal);
+  border: 1px solid #c8d9cd;
+  border-radius: 8px;
+}
+.relationship-panel :is(.relationship-endpoint, .relationship-field, .relationship-node),
+.relationship-candidates button,
+.relationship-count,
+.relationship-browse {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  min-height: 42px;
+  font-size: 13px;
+  color: var(--teal);
+}
+.relationship-endpoint {
+  grid-column: 1;
+  padding: 7px 0;
+}
+.relationship-endpoint + .relationship-endpoint,
+.relationship-picker,
+.relationship-path { border-top: 1px solid #dce6dc; }
+.relationship-endpoint span,
+.relationship-node span,
+.relationship-candidates button > span {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.relationship-panel small,
+.relationship-candidates span span {
+  display: block;
+  color: var(--muted-ink);
+  font-size: 13px;
+  font-weight: 400;
+}
+.relationship-candidates span span {
+  margin-left: 8px;
+  display: inline;
+}
+.relationship-field { margin: 10px 0 2px; }
+.relationship-field .book-query { flex: 1; min-width: 0; }
+.relationship-field .book-query input {
+  font-size: 15px;
+  height: 42px;
+  padding-right: 8px;
+}
+.relationship-field .book-query input:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: -2px;
+}
+.relationship-browse { margin-left: 36px; gap: 2px; }
+.relationship-count { flex-wrap: wrap; gap: 0 6px; }
+.relationship-count span:first-child { flex: 1 0 auto; color: var(--muted-ink); }
+.relationship-count button { min-height: 42px; padding-inline: 3px; }
+.relationship-candidates button {
+  padding: 8px;
+  width: 100%;
+  border-top: 1px solid #dce6dc;
+}
+.relationship-panel button:not(:disabled):hover { background: #eaf1eb; }
+
+/* Nodes open the family tree. Edges carry their own direction and source. */
+.relationship-panel .relationship-path h4,
+.profile .profile-chronicle h4 {
+  margin: 14px 0 4px;
+  color: var(--pine);
+  font: 750 17px/1.5 var(--song);
+}
+.relationship-path > p,
+.profile-sites p,
+.profile-chronicle > p,
+.profile-era > p {
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--muted-ink);
+  margin-bottom: 10px;
+}
+.relationship-node {
+  width: 100%;
+  padding: 9px 12px;
+  background: var(--paper);
+  border: 1px solid #c8d9cd;
+  border-radius: 8px;
+}
+.relationship-node::before {
+  content: "";
+  height: 9px;
+  width: 9px;
+  background: var(--teal);
+  border-radius: 50%;
+}
+.relationship-path li:is(:first-child, :last-child) .relationship-node {
+  background: #e4efe7;
+  border-color: #96b8a7;
+}
+.relationship-edge {
+  position: relative;
+  margin-left: 17px;
+  padding: 13px 0 9px 18px;
+  border-left: 2px solid #71988a;
+  font-size: 13px;
+}
+.relationship-edge::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -6px;
+  border-top: 7px solid #71988a;
+  border-inline: 5px solid transparent;
+}
+.relationship-edge[data-kind=lineage],
+.relationship-edge[data-kind=guardian] { border-left-style: dashed; }
+.relationship-edge > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.relationship-edge strong,
+.relationship-edge b {
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--teal);
+  background: #e2ece5;
+  font-size: 13px;
+}
+.relationship-edge:is([data-kind=lineage], [data-kind=guardian]) strong,
+.relationship-edge b {
+  color: #924421;
+  background: #f8e8d6;
+}
+.relationship-edge p { margin-top: 6px; }
+
+.profile-sites,
+.event-parallel {
+  color: var(--teal);
+  font-size: 14px;
+}
+.profile-sites { margin-top: 10px; }
+.profile-sites summary,
+.event-parallel summary {
+  padding-block: 9px;
+  cursor: pointer;
+  font-weight: 550;
+}
+.profile-chronicle {
+  overflow-wrap: anywhere;
+  border-top: 1px solid var(--rule);
+  margin-top: 8px;
+}
+.profile-chronicle h4,
+.profile-era h5 {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+}
+.profile-chronicle :is(h4, h5) small {
+  color: var(--muted-ink);
+  font: 400 13px/1.65 "Noto Sans SC Variable", sans-serif;
+  letter-spacing: 0;
+}
+.profile-chronicle .era-tags button { min-height: 36px; }
+.profile-era { margin: 16px 0; }
+.profile-era h5 {
+  color: var(--rust);
+  font-size: 15px;
+  font-weight: 650;
+  margin-bottom: 6px;
+}
+.profile-event {
+  padding: 0 0 12px 16px;
+  margin-left: 5px;
+  position: relative;
+  border-left: 1px solid #c6d7cc;
+}
+.profile-event::before {
+  content: "";
+  position: absolute;
+  top: 17px;
+  left: -5px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--teal);
+  outline: 3px solid var(--paper);
+}
+.event-opener {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0 8px;
+  align-items: center;
+}
+.event-opener .profile-citations:has(button + button) { grid-column: 1 / -1; }
+.event-opener .result {
+  padding: 8px 0;
+  border: none;
+  gap: 6px;
+  line-height: 1.55;
+  color: var(--pine);
+}
+.event-opener .result > svg:first-child { display: none; }
+.profile-event > p, .event-parallel p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--ink);
+}
+.profile-event .event-tags {
+  align-items: center;
+  margin: 8px 0 4px;
+  color: var(--muted-ink);
+  font-size: 13px;
+}
+.profile-event .event-tags button { text-align: left; }
+.event-parallel small {
+  display: block;
+  font-size: 13px;
+  line-height: 1.65;
+  margin-top: 6px;
+  color: var(--muted-ink);
+}
+@media (max-width: 480px) {
+  .relationship-panel { padding-inline: 9px; }
+  .relationship-field .book-query input { font-size: 16px; }
+  .relationship-field .book-query input::placeholder { font-size: 13px; }
+  .relationship-edge { padding-left: 12px; }
+  .relationship-count span:first-child { flex-basis: 100%; margin-top: 6px; }
+  .relationship-count { justify-content: space-between; }
+  .profile-citations button, .profile-event .event-tags button { min-height: 40px; }
+  .profile-event { padding-left: 11px; }
+}

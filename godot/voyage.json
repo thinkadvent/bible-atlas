@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "id": "paul-2",
+  "title": "保罗第二次宣教之旅",
+  "person": "paul",
+  "period": {
+    "id": "paul",
+    "name": "保罗宣教",
+    "date": "约公元46–62年",
+    "summary": "回看初期教会中的约公元46–62年：保罗从叙利亚的安提阿出发，走过小亚细亚和爱琴海两岸，后来被押往罗马。这段年代不用于推定书信的写作时间。"
+  },
+  "note": "特罗亚至腓立比四站依《使徒行传》16:11–15。路司得以西略去只记区域的路段；18:22 未明说问候教会的城市。",
+  "map": {
+    "file": "aegean.png",
+    "width": 1720,
+    "height": 1600,
+    "bounds": {
+      "west": 23.5,
+      "east": 27,
+      "north": 41.65,
+      "south": 39.15
+    },
+    "credit": "Natural Earth"
+  },
+  "attribution": {
+    "places": "OpenBible.info (CC BY 4.0)，选取地点、坐标取整并补充中文标注。",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "stops": [
+    {
+      "place": "troas",
+      "name": "特罗亚",
+      "lon": 26.16,
+      "lat": 39.75,
+      "x": 1307,
+      "y": 1216,
+      "certainty": "较确定",
+      "source": "https://www.openbible.info/geo/ancient/a91c509/troas",
+      "story": "troas-vision",
+      "title": "在特罗亚听见呼声",
+      "ref": "使徒行传 16:8–11",
+      "summary": "保罗夜里看见异象，有一个马其顿人站着向他求助。同行的人认定应当前往马其顿传福音，便设法从特罗亚开船，离开小亚细亚的西岸。"
+    },
+    {
+      "place": "samothrace",
+      "name": "撒摩特喇",
+      "lon": 25.58,
+      "lat": 40.45,
+      "x": 1022,
+      "y": 768,
+      "certainty": "较确定",
+      "source": "https://www.openbible.info/geo/ancient/a68750d/samothrace",
+      "story": "samothrace-sailing",
+      "title": "直航撒摩特喇",
+      "ref": "使徒行传 16:11",
+      "summary": "从特罗亚出海后，保罗一行直航撒摩特喇。这座岛位于爱琴海北部，是经文记录的第一段航程终点。作者没有交代他们在岛上的活动。"
+    },
+    {
+      "place": "neapolis",
+      "name": "尼亚波利",
+      "lon": 24.42,
+      "lat": 40.94,
+      "x": 452,
+      "y": 454,
+      "certainty": "较确定",
+      "source": "https://www.openbible.info/geo/ancient/a6a7150/neapolis",
+      "story": "neapolis-landfall",
+      "title": "次日抵达尼亚波利",
+      "ref": "使徒行传 16:11–12",
+      "summary": "第二天，船从撒摩特喇来到马其顿沿岸的尼亚波利。经文用这座港口衔接海上的航段与前往内陆的路程，接下来便写到腓立比。"
+    },
+    {
+      "place": "philippi",
+      "name": "腓立比",
+      "lon": 24.29,
+      "lat": 41.01,
+      "x": 388,
+      "y": 410,
+      "certainty": "较确定",
+      "source": "https://www.openbible.info/geo/ancient/a49e1d0/philippi",
+      "story": "lydia-riverside",
+      "title": "在腓立比河边遇见吕底亚",
+      "ref": "使徒行传 16:12–15",
+      "summary": "从尼亚波利来到腓立比后，保罗一行住了几天。安息日，他们出城到河边，向聚集的妇女讲道。卖紫色布匹的吕底亚和全家受洗，又邀请他们住在家里。"
+    }
+  ]
+}

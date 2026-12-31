@@ -1,0 +1,66 @@
+.place-objects { margin: 14px 0 4px; }
+.object-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  color: var(--pine);
+  background: #f7efe2;
+  border-radius: 8px;
+  font-weight: 650;
+  text-align: left;
+}
+.object-toggle small { margin-left: auto; color: var(--rust); font: 650 14px Georgia, serif; }
+.object-panel, .structure-page { margin-top: 10px; }
+.object-panel > p, .structure-page > p, .object-others > p, .object-note {
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--muted-ink);
+}
+.object-picks { margin: 8px 0 4px; }
+.object-picks button, .place-objects .catalog-tags button { min-height: 40px; }
+.object-detail {
+  margin-top: 8px;
+  padding: 12px 12px 8px;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: #fffdf8;
+}
+.object-kicker { color: var(--rust); font-size: 13px; font-weight: 550; }
+.object-detail h4 { margin: 4px 0 8px; font: 750 20px/1.4 var(--song); color: var(--pine); }
+.object-detail > p { font-size: 15px; line-height: 1.8; }
+.object-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.object-actions button, .object-others button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--teal);
+  font-weight: 550;
+  text-align: left;
+}
+.object-others { margin-top: 8px; }
+.object-others button {
+  width: 100%;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-top: 1px solid var(--rule);
+  color: var(--ink);
+}
+.object-others small { display: block; margin-top: 3px; color: var(--muted-ink); font-weight: 400; }
+.object-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+.object-shortcuts button {
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid #d9cfbd;
+  border-radius: 999px;
+  color: var(--pine);
+  background: #fffdf8;
+}

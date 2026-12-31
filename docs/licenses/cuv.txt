@@ -1,0 +1,13 @@
+章节目次及地名索引参考来源：《新标点和合本》（简体）Chinese Union Version (simplified), cmn-cu89s
+来源：https://ebible.org/details.php?id=cmn-cu89s
+该版本的 eBible.org 详情页及压缩包 cmn-cu89s_about.htm 标注 Public Domain（公共领域）。
+资料版本：2026-11-10。此版不同于《和合本修订版》，不包含用户的本机文本。
+
+图集仅保留章、节编号和部分地名的地点 ID 索引，不提供或分发译本正文。
+地名匹配参考 https://ebible.org/Scriptures/cmn-cu89s_vpl.zip ；标记不表示人物一定到访。
+合节编号参考 https://ebible.org/Scriptures/cmn-cu89s_usfm.zip 。
+图集故事与地图解说为摘要，不是经文译文。
+
+原始参考资料归档 SHA-256：
+6283137b11bd8181b56f36be2ebd39bbd99102809ef2e0cc74c3d6af954f2265  cmn-cu89s_vpl.zip
+cfb125d2d9de4bde3d5b9f1ca5f3f5f703a091e1b1cf67279399ea26d4d36214  cmn-cu89s_usfm.zip

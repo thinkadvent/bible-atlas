@@ -1,0 +1,63 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Dossier.gd" id="1"]
+
+[node name="Dossier" type="Control"]
+offset_right = 420.0
+offset_bottom = 800.0
+script = ExtResource("1")
+
+[node name="Number" type="Label" parent="."]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 43.0
+offset_right = 232.0
+offset_bottom = 75.0
+theme_override_colors/font_color = Color(0.91, 0.76, 0.47, 1)
+theme_override_font_sizes/font_size = 19
+
+[node name="Close" type="Button" parent="."]
+layout_mode = 0
+offset_left = 257.0
+offset_top = 35.0
+offset_right = 380.0
+offset_bottom = 83.0
+text = "返回行程"
+
+[node name="Place" type="Label" parent="."]
+layout_mode = 0
+offset_left = 38.0
+offset_top = 95.0
+offset_right = 380.0
+offset_bottom = 163.0
+theme_override_colors/font_color = Color(0.99, 0.96, 0.85, 1)
+theme_override_font_sizes/font_size = 42
+
+[node name="Coordinates" type="Label" parent="."]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 170.0
+offset_right = 380.0
+offset_bottom = 196.0
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.7, 0.8, 0.76, 1)
+theme_override_font_sizes/font_size = 16
+
+[node name="Tabs" type="TabBar" parent="."]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 218.0
+offset_right = 396.0
+offset_bottom = 268.0
+theme_override_font_sizes/font_size = 18
+tab_alignment = 1
+
+[node name="Body" type="RichTextLabel" parent="."]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 290.0
+offset_right = 392.0
+offset_bottom = 760.0
+theme_override_colors/default_color = Color(0.95, 0.93, 0.84, 1)
+theme_override_constants/line_separation = 6
+theme_override_font_sizes/normal_font_size = 18

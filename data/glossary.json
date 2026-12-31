@@ -1,0 +1,290 @@
+[
+  {
+    "id": "mesopotamia",
+    "term": "两河流域",
+    "group": "地理",
+    "definition": "指幼发拉底河与底格里斯河之间及沿岸的地区，也叫美索不达米亚。《创世记》说他拉一家从吾珥迁到北部的哈兰。图中按传统说法把吾珥标在南部平原上，也有学者认为它在北方。",
+    "story": "leaving-ur",
+    "ref": "创世记 11:31–32",
+    "periods": ["patriarchs", "exile", "return"]
+  },
+  {
+    "id": "canaan",
+    "term": "迦南",
+    "group": "地理",
+    "definition": "古代地中海东岸一带的地名，范围随时代和文献而异。沿海有平原，往内陆走则有连绵山地。《创世记》说亚伯兰一家到了迦南，又到了示剑，前者指一片地域，后者是山间的城邑。",
+    "story": "oak-at-shechem",
+    "ref": "创世记 12:5–7",
+    "periods": ["patriarchs", "exodus", "judges"]
+  },
+  {
+    "id": "wilderness",
+    "term": "旷野",
+    "group": "地理",
+    "definition": "经文中常指远离村镇和耕地、人烟稀少的地方。旷野可以有石山、季节性河谷和能供羊群吃草的坡地，未必满眼黄沙。摩西回顾从何烈山到加低斯巴尼亚的路程时，就提到沿途的旷野。",
+    "story": "spies-return",
+    "ref": "申命记 1:19–21",
+    "periods": ["exodus", "united", "jesus"]
+  },
+  {
+    "id": "jordan-river",
+    "term": "约旦河",
+    "group": "地理",
+    "definition": "发源于黑门山一带，向南流入加利利海，再沿低洼的河谷注入死海。《约书亚记》说以色列人在收割季节渡河，那时河水涨过两岸。他们从东岸的什亭出发，渡河后面对的就是耶利哥。",
+    "story": "joshua-crossing",
+    "ref": "约书亚记 3:1–17",
+    "periods": ["exodus", "divided", "jesus"]
+  },
+  {
+    "id": "jerusalem",
+    "term": "耶路撒冷",
+    "group": "地理",
+    "definition": "坐落在地中海与死海之间的山地，从约旦河谷往这里走要一路爬坡，这也是经文常说「上耶路撒冷」的地理背景。《撒母耳记下》说大卫取下城中的锡安堡垒，定居在那里，称它为大卫城。",
+    "story": "david-city",
+    "ref": "撒母耳记下 5:6–9",
+    "periods": ["united", "return", "jesus"]
+  },
+  {
+    "id": "samaria",
+    "term": "撒玛利亚",
+    "group": "地理",
+    "definition": "这个名字既可指城，也可指地区。《列王纪下》记述亚述军队围攻撒玛利亚时，指的是北国以色列建在山上的都城。福音书说从犹太往加利利经过撒玛利亚，指的是两地之间的山地区域。",
+    "story": "fall-of-samaria",
+    "ref": "列王纪下 17:5–6",
+    "periods": ["divided", "jesus", "church"]
+  },
+  {
+    "id": "babylon",
+    "term": "巴比伦",
+    "group": "地理",
+    "definition": "幼发拉底河畔的古城，遗址在今伊拉克巴格达以南。这个名字也用来称以它为都的王国。当地河渠纵横，《诗篇》中被掳的人坐在巴比伦的河边，想起故乡耶路撒冷，把琴挂在柳树上。",
+    "story": "guide-psalms",
+    "ref": "诗篇 137:1–4",
+    "periods": ["divided", "exile", "return"]
+  },
+  {
+    "id": "sea-of-galilee",
+    "term": "加利利海",
+    "group": "地理",
+    "definition": "虽称为海，却是约旦河流经的一座淡水湖，福音书中也叫革尼撒勒湖或提比哩亚海。沿岸居民靠捕鱼为生的场景见于《马太福音》：彼得和安得烈正在撒网，另一对兄弟在船上帮父亲补网。",
+    "story": "fishermen-called",
+    "ref": "马太福音 4:18–22",
+    "periods": ["jesus"]
+  },
+  {
+    "id": "asia-minor",
+    "term": "小亚细亚",
+    "group": "地理",
+    "definition": "黑海与地中海之间向西伸出的半岛，约当今天土耳其的亚洲部分。保罗在以弗所讲道时，《使徒行传》提到的「亚细亚」是罗马在半岛西部设置的行省，范围比整个小亚细亚小得多。",
+    "story": "ephesus-school",
+    "ref": "使徒行传 19:8–10",
+    "periods": ["church", "paul"]
+  },
+  {
+    "id": "macedonia",
+    "term": "马其顿",
+    "group": "地理",
+    "definition": "爱琴海北岸一带的古地名，保罗时代是罗马的一个行省，包括今希腊北部的腓立比和帖撒罗尼迦。《使徒行传》记载，保罗一行从小亚细亚渡海，在尼亚波利上岸，再往内陆来到腓立比。",
+    "story": "neapolis-landfall",
+    "ref": "使徒行传 16:11–12",
+    "periods": ["paul"]
+  },
+  {
+    "id": "tribe",
+    "term": "支派",
+    "group": "历史",
+    "definition": "古以色列人按共同祖先划分的群体，传统上追溯到雅各的十二个儿子。支派也参与土地分配。《约书亚记》说在示罗聚会时，尚未分到土地的七个支派各选三人，走访各地，按城邑登记。",
+    "story": "assembly-shiloh",
+    "ref": "约书亚记 18:2–10",
+    "periods": ["exodus", "judges", "united"]
+  },
+  {
+    "id": "judge",
+    "term": "士师",
+    "group": "历史",
+    "definition": "《士师记》用来称呼以色列人立王以前的一些领袖。他们有的处理争端，有的在危难中召集支派迎敌。女先知底波拉坐在以法莲山地的棕树下听人诉讼，也曾召巴拉来，传达出战的命令。",
+    "story": "deborah-palm",
+    "ref": "士师记 4:4–7",
+    "periods": ["judges", "united"]
+  },
+  {
+    "id": "israel",
+    "term": "以色列",
+    "group": "历史",
+    "definition": "在《创世记》中是雅各所得的新名字，也用来统称他的后代。所罗门死后，北方支派在示剑与大卫王室决裂，另立耶罗波安为王。此后读到「以色列王」与「犹大王」并列，前者通常指北国的王。",
+    "story": "kingdom-splits",
+    "ref": "列王纪上 12:16–20",
+    "periods": ["patriarchs", "united", "divided"]
+  },
+  {
+    "id": "judah",
+    "term": "犹大",
+    "group": "历史",
+    "definition": "雅各的一个儿子名叫犹大，他的名字也用来称呼一个支派和该支派在南方的领地。大卫先在希伯仑作犹大王，后来才统治以色列众支派。王国分裂后，以耶路撒冷为都的南国也称犹大。",
+    "story": "david-hebron",
+    "ref": "撒母耳记下 5:1–5",
+    "periods": ["united", "divided", "exile"]
+  },
+  {
+    "id": "assyria",
+    "term": "亚述",
+    "group": "历史",
+    "definition": "兴起于底格里斯河上游一带的古代强国，尼尼微曾是它的都城。亚述先后攻陷北国的撒玛利亚、进攻南国犹大。《以赛亚书》写亚述王从拉吉派人到耶路撒冷，在城外用犹大话劝降。",
+    "story": "guide-isaiah",
+    "ref": "以赛亚书 36:1–16",
+    "periods": ["divided"]
+  },
+  {
+    "id": "exile",
+    "term": "被掳",
+    "group": "历史",
+    "definition": "指战败一方的居民被强行迁往异地。公元前六世纪，巴比伦军队曾分批迁走犹大居民，并非人人都离开了故土。《耶利米书》说耶路撒冷城破后，一些穷人留在犹大，还分到了葡萄园和田地。",
+    "story": "jerusalem-breached",
+    "ref": "耶利米书 39:8–10",
+    "periods": ["divided", "exile", "return"]
+  },
+  {
+    "id": "persia",
+    "term": "波斯",
+    "group": "历史",
+    "definition": "兴起于今伊朗西南部的古代帝国。波斯攻取巴比伦后，犹大也归入它的版图。《尼希米记》中的书珊是波斯王室驻地之一。尼希米要回耶路撒冷修城，先向国王求取通行文书和调拨木料的命令。",
+    "story": "nehemiah-petition",
+    "ref": "尼希米记 2:5–8",
+    "periods": ["exile", "return", "intertestament"]
+  },
+  {
+    "id": "return-from-exile",
+    "term": "归回",
+    "group": "历史",
+    "definition": "指波斯统治时期，被迁往巴比伦的犹大人及其后代陆续返回故土。有人回到耶路撒冷重建圣殿，也有人继续留居异乡。《以斯拉记》记下一次归途，从正月初一启程到五月初一抵达，历时四个月。",
+    "story": "ezra-departs",
+    "ref": "以斯拉记 7:6–13",
+    "periods": ["exile", "return"]
+  },
+  {
+    "id": "roman-empire",
+    "term": "罗马帝国",
+    "group": "历史",
+    "definition": "以意大利的罗马城为中心，疆域环绕地中海。帝国派官员治理各行省，犹太地的罗马总督常驻海港凯撒利亚。保罗在这里受审时要求上告于凯撒，所说的「凯撒」是罗马皇帝的称号。",
+    "story": "appeal-to-caesar",
+    "ref": "使徒行传 25:9–12",
+    "periods": ["jesus", "church", "paul"]
+  },
+  {
+    "id": "covenant",
+    "term": "约",
+    "group": "信仰与生活",
+    "definition": "古人以立约确认彼此的关系和承诺，君王和百姓之间也可以立约。圣经还用这个词描述神与人之间的关系。在西奈山的叙事中，摩西把神的话转告长老，百姓同声应允，愿意遵守所听到的话。",
+    "story": "sinai-covenant",
+    "ref": "出埃及记 19:3–8",
+    "periods": ["origins", "patriarchs", "exodus"]
+  },
+  {
+    "id": "law",
+    "term": "律法",
+    "group": "信仰与生活",
+    "definition": "在圣经中常指摩西传给以色列人的教导，内容涉及敬拜、节期、饮食和邻里纠纷等。律法书也会当众宣读。《尼希米记》描写以斯拉站在耶路撒冷水门前的木台上读书，利未人向听众讲明意思。",
+    "story": "read-the-law",
+    "ref": "尼希米记 8:1–8",
+    "periods": ["exodus", "return", "jesus"]
+  },
+  {
+    "id": "tabernacle",
+    "term": "会幕",
+    "group": "信仰与生活",
+    "definition": "《出埃及记》描述的一座可以拆卸、搬运的帐幕，是以色列人在旷野敬拜神的场所。会幕内用幔子隔出安放约柜的至圣所。《约书亚记》记载，进入迦南以后，众人在示罗把会幕搭了起来。",
+    "story": "assembly-shiloh",
+    "ref": "约书亚记 18:1–2",
+    "periods": ["exodus", "judges", "united"]
+  },
+  {
+    "id": "priest",
+    "term": "祭司",
+    "group": "信仰与生活",
+    "definition": "在圣所主持献祭、烧香等礼仪的人。按犹太传统，祭司的职分由亚伦的后代承接，分班轮流到耶路撒冷的圣殿供职。《路加福音》说，撒迦利亚轮值时抽中进殿烧香的签，百姓则在殿外祷告。",
+    "story": "john-announced",
+    "ref": "路加福音 1:5–10",
+    "periods": ["exodus", "return", "jesus"]
+  },
+  {
+    "id": "temple",
+    "term": "圣殿",
+    "group": "信仰与生活",
+    "definition": "这里指耶路撒冷供祭司献祭、百姓朝圣的场所。《列王纪上》记述所罗门建殿后，祭司把约柜抬进内殿。这座殿后来毁于巴比伦军队之手。归回者重建的殿称为第二圣殿，耶稣时代已历经扩建。",
+    "story": "temple-dedication",
+    "ref": "列王纪上 8:1–9",
+    "periods": ["united", "return", "intertestament"]
+  },
+  {
+    "id": "prophet",
+    "term": "先知",
+    "group": "信仰与生活",
+    "definition": "圣经中受神差遣、向人传话的人。先知有时谈及将来，也会直指眼前的不公，甚至与掌权者发生冲突。阿摩司本是牧人，他在北国的伯特利发出警告，当地祭司便要他回南方的犹大去。",
+    "story": "amos-7",
+    "ref": "阿摩司书 7:10–15",
+    "periods": ["divided", "exile", "return"]
+  },
+  {
+    "id": "synagogue",
+    "term": "会堂",
+    "group": "信仰与生活",
+    "definition": "犹太人聚集、祷告、诵读和讲解经书的地方。各地的会堂与耶路撒冷的圣殿曾长期并存。保罗来到彼西底的安提阿，安息日走进会堂，等律法书和先知书读完，管会堂的人便请他发言。",
+    "story": "pisidian-sermon",
+    "ref": "使徒行传 13:14–16",
+    "periods": ["jesus", "church", "paul"]
+  },
+  {
+    "id": "sabbath",
+    "term": "安息日",
+    "group": "信仰与生活",
+    "definition": "犹太人把每周的第七日留作休息和敬拜之用，按传统从星期五日落开始，到星期六入夜结束。《出埃及记》的十诫以神创造天地后休息为由，规定仆婢、寄居的客旅和牲畜也要歇工。",
+    "story": "sinai-covenant",
+    "ref": "出埃及记 20:8–11",
+    "periods": ["exodus", "jesus", "paul"]
+  },
+  {
+    "id": "passover",
+    "term": "逾越节",
+    "group": "信仰与生活",
+    "definition": "犹太人在春天纪念以色列人离开埃及的节日。节名来自《出埃及记》中灾祸越过有血作记号的房屋的故事。圣殿尚在时，许多人到耶路撒冷过节。《路加福音》记述彼得和约翰进城预备节筵。",
+    "story": "last-supper",
+    "ref": "路加福音 22:7–15",
+    "periods": ["exodus", "divided", "jesus"]
+  },
+  {
+    "id": "pentecost",
+    "term": "五旬节",
+    "group": "信仰与生活",
+    "definition": "犹太人的七七节，与小麦收成有关。从献上初熟禾捆那天起数满七周，次日是第五十天，因此又称五旬节。《使徒行传》写这天在耶路撒冷，门徒被圣灵充满，来自各地的人听见了自己的乡音。",
+    "story": "pentecost",
+    "ref": "使徒行传 2:1–11",
+    "periods": ["exodus", "church", "paul"]
+  },
+  {
+    "id": "apostle",
+    "term": "使徒",
+    "group": "信仰与生活",
+    "definition": "这个称呼有受差遣的使者之意。福音书中，耶稣从门徒中选出的十二人称为使徒。新约中这个称呼也用于其他人，例如《使徒行传》写路司得人要向巴拿巴和保罗献祭时，就称他们两人为使徒。",
+    "story": "lystra-crowd",
+    "ref": "使徒行传 14:11–15",
+    "periods": ["jesus", "church", "paul"]
+  },
+  {
+    "id": "gentiles",
+    "term": "外邦人",
+    "group": "信仰与生活",
+    "definition": "新约中通常是犹太人对其他各族人的统称，区分的依据不是住在哪一国。住在犹太地海港凯撒利亚的罗马军官哥尼流就是一例。彼得来到他家，同行的犹太信徒惊讶地看到外邦人也领受了圣灵。",
+    "story": "cornelius-house",
+    "ref": "使徒行传 10:44–48",
+    "periods": ["jesus", "church", "paul"]
+  },
+  {
+    "id": "church",
+    "term": "教会",
+    "group": "信仰与生活",
+    "definition": "新约中常指信奉耶稣的人组成的群体，可以指一座城里的信徒，也可以泛指各地信徒，并非指一栋建筑。《使徒行传》说巴拿巴和扫罗在安提阿与教会一同聚集，门徒在那里开始被称为基督徒。",
+    "story": "called-christians",
+    "ref": "使徒行传 11:19–26",
+    "periods": ["church", "paul"]
+  }
+]

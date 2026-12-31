@@ -1,0 +1,68 @@
+[
+  {
+    "id": "wells",
+    "title": "先祖的水井与帐棚",
+    "summary": "从哈兰到迦南，读三代先祖的故事。对照牧场、水源和饥荒怎样影响一家人的选择。",
+    "stories": ["call-at-haran", "oak-at-shechem", "tent-at-bethel", "toward-negev", "famine-in-egypt", "parting-with-lot", "isaac-well", "jacob-well"]
+  },
+  {
+    "id": "wilderness",
+    "title": "旷野与约旦河两岸",
+    "summary": "比较起行、立约、探子回报和渡河前后涉及的地点。西奈山取传统位置，过海处与渡河点未精确标定。",
+    "stories": ["leave-rameses", "sinai-covenant", "spies-return", "moses-looks-west", "joshua-crossing", "jericho-walls", "assembly-shiloh"]
+  },
+  {
+    "id": "capitals",
+    "title": "从王城到两个王国",
+    "summary": "从希伯仑、耶路撒冷到示剑和撒玛利亚，观察政治与敬拜中心如何改变。点故事切换对应时期。",
+    "stories": ["david-hebron", "david-city", "temple-dedication", "kingdom-splits", "northern-altars", "jeroboam-samaria", "fall-of-samaria"]
+  },
+  {
+    "id": "refuge",
+    "title": "饥荒、寄居与归乡",
+    "summary": "离乡的原因是否相同？以埃及、摩押和伯利恒为线索，对照不同家庭的故事。",
+    "stories": ["famine-in-egypt", "joseph-sold", "family-reunited", "naomi-departure", "ruth-chooses", "ruth-gleans", "flight-to-egypt"]
+  },
+  {
+    "id": "exiles",
+    "title": "被掳者与归回者",
+    "summary": "书信的两端、流亡者的落脚处、归回者的出发地，分别提示哪些方向？这些地点不是一条行军路线。",
+    "stories": ["jeremiah-letter", "jerusalem-breached", "stay-at-mizpah", "taken-to-egypt", "guide-psalms", "altar-restored", "ezra-departs", "ezra-arrives", "nehemiah-petition"]
+  },
+  {
+    "id": "temple",
+    "title": "圣殿的兴建与重献",
+    "summary": "同一座城，多次建造与奉献。对读各时期的耶路撒冷与周边地区，《马加比一书》作为两约之间的历史背景。",
+    "stories": ["temple-dedication", "jerusalem-breached", "altar-restored", "haggai-1", "second-temple", "maccabees-assemble", "temple-rededicated", "beautiful-gate"]
+  },
+  {
+    "id": "galilee",
+    "title": "加利利的村镇与湖岸",
+    "summary": "拿撒勒、迦拿、迦百农与加利利海，分别出现在怎样的故事里？对读不同福音书，选读次序并非精确编年。",
+    "stories": ["childhood-nazareth", "fishermen-called", "cana-wedding", "capernaum-house", "calming-the-storm"]
+  },
+  {
+    "id": "passion",
+    "title": "从伯大尼到空坟墓",
+    "summary": "走近受难与复活的叙事。耶路撒冷城内外的事件共用城市参考点，不代表各各他或坟墓的确址。",
+    "stories": ["bethany-supper", "entry-jerusalem", "last-supper", "crucifixion", "empty-tomb"]
+  },
+  {
+    "id": "communities",
+    "title": "初期教会与地中海",
+    "summary": "从耶路撒冷到港城，再到安提阿、马其顿与罗马，对读不同地方的群体。",
+    "stories": ["pentecost", "tabitha", "cornelius-house", "called-christians", "lydia-riverside", "thessalonica-sabbaths", "corinth-tentmakers", "rome-lodging"]
+  },
+  {
+    "id": "ports",
+    "title": "保罗航程中的港口与海岛",
+    "summary": "从启航、换船，到佳澳的越冬争论、海难与再度启航，对照几段不同的航行。",
+    "stories": ["ship-at-seleucia", "attalia-sailing", "troas-vision", "samothrace-sailing", "neapolis-landfall", "change-at-patara", "myra-ship", "winter-harbor", "malta-wreck", "syracuse-stop"]
+  },
+  {
+    "id": "seven-churches",
+    "title": "拔摩岛与亚细亚七教会",
+    "summary": "按《启示录》列出的次序，比较七座城收到的信。拔摩是叙述者所在的海岛，连读的次序不代表他逐城到访。",
+    "stories": ["patmos-seven-addresses", "ephesus-first-love", "smyrna-poverty", "pergamum-antipas", "thyatira-hold-fast", "sardis-wake-up", "philadelphia-open-door", "laodicea-riches"]
+  }
+]

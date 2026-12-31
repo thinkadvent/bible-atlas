@@ -1,0 +1,9 @@
+BibleData — Brady Stephenson
+https://github.com/BradyStephenson/bible-data/tree/2c68de48644e326ca8f8d5c803a56e01ee870cb4
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Changes: selected person, family and verse-reference data, added Chinese
+names, resolved homonyms, combined reciprocal relationships, corrected and
+supplemented the genealogy, and indexed the result for the atlas and Godot.
+No Bible translation text is included in these records.

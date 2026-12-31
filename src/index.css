@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* The same palette drives the reader, dialogs and shadcn controls. */
+@theme inline {
+  --font-sans: "Noto Sans SC Variable", "Microsoft YaHei", sans-serif;
+  --font-heading: var(--song);
+  --color-background: var(--paper);
+  --color-foreground: var(--ink);
+  --color-popover: var(--paper);
+  --color-popover-foreground: var(--ink);
+  --color-border: var(--rule);
+  --color-input: var(--rule);
+  --color-ring: var(--teal);
+  --color-primary: var(--teal);
+  --color-primary-foreground: white;
+  --color-secondary: #f7f3e9;
+  --color-secondary-foreground: var(--pine);
+  --color-muted: #f3eee3;
+  --color-muted-foreground: var(--muted-ink);
+  --color-destructive: var(--rust);
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  body { @apply bg-background text-foreground; }
+}
+
+/* Both entry points use the same viewport, including dialogs portalled to body. */
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --app-height: calc(100dvh - var(--safe-top) - var(--safe-bottom));
+}
+#root {
+  padding: var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
+  background: linear-gradient(var(--pine) var(--safe-top), var(--paper) var(--safe-top));
+}
+:root [data-slot="dialog-content"] {
+  left: calc((100% + var(--safe-left) - var(--safe-right)) / 2);
+  top: calc(var(--safe-top) + var(--app-height) / 2);
+  max-width: calc(100% - var(--safe-left) - var(--safe-right));
+}
+@media (pointer: coarse) {
+  /* Prevent iOS from zooming the entire map when an input gains focus. */
+  :root :is(main, [role="dialog"]) :is(input, select, textarea):not([type="file"]) {
+    font-size: 16px;
+  }
+  button { touch-action: manipulation; }
+}

@@ -1,0 +1,34 @@
+appId: org.bibleatlas.history
+productName: 圣经历史地图集
+directories:
+  output: release
+asar: true
+npmRebuild: false
+files:
+  - dist/**/*
+  - desktop/main.cjs
+  - assets/desktop/icon.png
+  # Vite and esbuild bundle all runtime imports except Electron itself.
+  - "!**/node_modules/**/*"
+
+win:
+  icon: assets/desktop/icon.ico
+  target:
+    - target: nsis
+      arch: [x64]
+nsis:
+  artifactName: "${productName}-${version}-Windows-${arch}.${ext}"
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+
+mac:
+  icon: assets/desktop/icon.icns
+  category: public.app-category.education
+  identity: "-" # Ad-hoc signing for local use, including Apple silicon.
+  target:
+    - target: dmg
+      arch: [arm64, x64]
+dmg:
+  artifactName: "${productName}-${version}-macOS-${arch}.${ext}"

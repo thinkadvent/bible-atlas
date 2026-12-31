@@ -1,0 +1,306 @@
+:root {
+  --ink: #302f27;
+  --muted-ink: #746b5e;
+  --rust: #ae4526;
+  --teal: #205b50;
+  --pine: #163f39;
+  --gold: #f2d398;
+  --rule: #e6dfd1;
+  --paper: #fffdf7;
+  --song: "Noto Serif SC Variable", "Songti SC", serif;
+  font-family: "Noto Sans SC Variable", "Microsoft YaHei", sans-serif;
+}
+button, select { cursor: pointer; }
+button:disabled { opacity: .4; cursor: default; }
+button:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--rust);
+  outline-offset: -2px;
+}
+button svg {
+  width: 19px;
+  height: 19px;
+  flex: none;
+  stroke-width: 1.8;
+}
+main {
+  --rail: clamp(330px, 26.5vw, 404px);
+  --gutter: clamp(16px, 2vw, 38px);
+  color: var(--ink);
+  background: var(--paper);
+  height: var(--app-height);
+  overflow: clip;
+  display: grid;
+  grid-template: clamp(62px, 8.2dvh, 78px) minmax(0, 1fr) clamp(88px, 11.6dvh, 112px) / minmax(0, 1fr);
+}
+.masthead, .masthead button, .masthead nav, .actions, .chronology, .timeline, .back {
+  display: flex;
+  align-items: center;
+}
+.masthead {
+  z-index: 10;
+  gap: 18px;
+  justify-content: space-between;
+  padding: 0 var(--gutter);
+  background: linear-gradient(104deg, #123d37, #174940 55%, #103c37);
+  color: var(--paper);
+  box-shadow: 0 2px 10px #2d260e21;
+  white-space: nowrap;
+}
+.masthead button:focus-visible { outline-color: var(--gold); }
+.brand {
+  font: 800 clamp(20px, 1.65vw, 28px) var(--song);
+  letter-spacing: .055em;
+  gap: 11px;
+}
+.brand svg { width: 40px; height: 40px; color: var(--gold); }
+.masthead nav {
+  container: atlas-nav / inline-size;
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  justify-content: space-evenly;
+}
+.masthead nav button {
+  height: 100%;
+  position: relative;
+  font-size: clamp(15px, 1.15vw, 17px);
+  font-weight: 500;
+  gap: 7px;
+  color: #f3f5ec;
+}
+.masthead nav [aria-current], .masthead nav button:hover, .actions button:hover {
+  color: var(--gold);
+}
+.masthead nav [aria-current]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 3px;
+  background: var(--gold);
+}
+.actions { gap: .45vw; }
+.actions button { justify-content: center; width: 36px; height: 38px; }
+.actions button svg { width: 21px; height: 21px; }
+.actions .search {
+  padding: 0 10px 0 13px;
+  width: clamp(232px, 17.5vw, 312px);
+  margin-right: 7px;
+  gap: 9px;
+  color: #d6e0d9;
+  border-radius: 8px;
+  background: #ffffff12;
+  border: 1px solid #ffffff47;
+  font-size: 13px;
+}
+.search svg { max-width: 17px; }
+.search kbd {
+  margin-left: auto;
+  border: 1px solid #ffffff43;
+  border-radius: 4px;
+  width: 18px;
+  font: 12px/18px sans-serif;
+}
+.stage {
+  display: grid;
+  grid-template: minmax(0, 1fr) / var(--rail) minmax(0, 1fr);
+  isolation: isolate;
+  overflow: clip;
+}
+.map-frame {
+  position: relative;
+  grid-area: 1 / 2;
+  overflow: clip;
+  isolation: isolate;
+  background: #ecdcbc;
+}
+.itinerary { grid-area: 1 / 1; }
+.stage[data-folded=true] .map-frame { grid-area: 1 / 1 / -1 / -1; }
+.stage[data-folded=true] .itinerary { display: none; }
+.back {
+  color: var(--teal);
+  gap: 4px;
+  font-size: 14px;
+  width: fit-content;
+}
+.back:hover { color: var(--rust); }
+.chronology {
+  z-index: 4;
+  padding: 0 var(--gutter);
+  border-top: 1px solid #c7b79d;
+  background: linear-gradient(#fcf8ef, #fffdf7);
+  box-shadow: 0 -2px 12px #5133150d;
+  gap: 8px;
+}
+.era-arrow {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid #d6cbb8;
+  color: var(--teal);
+}
+.era-arrow:enabled:hover { background: var(--teal); color: white; }
+.era-play {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  flex: none;
+  gap: 5px;
+  height: 36px;
+  padding: 0 11px;
+  color: var(--paper);
+  background: var(--teal);
+  border-radius: 18px;
+  font-size: 14px;
+}
+.era-play:hover { background: var(--pine); }
+.era-play svg { width: 14px; height: 14px; }
+.timeline {
+  flex: 1;
+  height: 100%;
+  overflow: auto hidden;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.timeline button {
+  min-width: 93px;
+  flex: 1;
+  height: 100%;
+  white-space: nowrap;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.peg {
+  width: 100%;
+  height: 18px;
+  margin-bottom: 3px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(#bfab8e,#bfab8e) center / 100% 1px no-repeat;
+}
+.timeline button:first-child .peg { background-size: 50% 1px; background-position: right; }
+.timeline button:last-child .peg { background-size: 50% 1px; background-position: left; }
+.peg::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 2px solid #c3ac87;
+}
+.timeline b { color: #584c3e; font-size: clamp(14px, 1.05vw, 17px); font-weight: 600; }
+.timeline small { font-size: 12px; color: var(--muted-ink); }
+.timeline button:hover b, .timeline [aria-pressed=true] :is(b,small) { color: var(--rust); }
+.timeline [aria-pressed=true] b { font-weight: 750; }
+.timeline button:hover .peg::before { border-color: var(--rust); }
+.timeline [aria-pressed=true] .peg::before {
+  background: var(--rust);
+  width: 16px;
+  height: 16px;
+  border: 3px solid var(--paper);
+  box-shadow: 0 0 0 1.5px var(--rust);
+}
+@media (max-width: 1170px) {
+  .masthead nav button { gap: 5px; }
+  .actions .search { width: 76px; gap: 6px; margin: 0; padding: 0; font-size: 14px; }
+  .search-detail, .search kbd { display: none; }
+}
+@media (max-width: 955px) {
+  main { --rail: 305px; --gutter: 14px; }
+  .brand { font-size: 18px; gap: 7px; }
+  .brand svg { width: 32px; }
+  .actions { gap: 2px; }
+}
+@media (max-width: 820px) {
+  main { grid-template-rows: 92px minmax(0, 1fr) 72px; }
+  .masthead {
+    display: grid;
+    grid-template: 48px 44px / 1fr auto;
+    gap: 0;
+    padding: 0 8px;
+  }
+  .brand { padding-left: 6px; justify-self: start; }
+  .masthead nav { grid-area: 2 / 1 / 3 / -1; }
+  .masthead nav button { flex: 1 0 auto; justify-content: center; }
+  .masthead nav svg { width: 17px; }
+  .masthead nav [aria-current]::after { inset-inline: 12%; }
+  .actions button { width: 42px; height: 44px; }
+  .actions .search { color: white; }
+  .chronology { padding: 0 5px; gap: 1px; }
+  .era-play { width: 38px; height: 38px; padding: 0; }
+  .era-play span { display: none; }
+  .era-arrow { width: 35px; height: 44px; border: none; }
+  .timeline button { min-width: 94px; gap: 2px; }
+  .timeline small { font-size: 11px; }
+}
+@media (max-width: 820px) and (min-height: 541px), (max-width: 539px) {
+  .stage {
+    --sheet: clamp(208px, 40%, 352px);
+    grid-template: minmax(0, 1fr) var(--sheet) / minmax(0, 1fr);
+  }
+  .stage[data-mode=story], .stage[data-mode=study] { --sheet: min(52%, 440px); }
+  .itinerary { grid-area: 2 / 1; }
+  .map-frame { grid-area: 1 / 1; }
+}
+@media (max-width: 480px) {
+  .timeline button { min-width: calc(100% / 3); }
+}
+@media (max-width: 359px) {
+  .brand { font-size: 16px; gap: 5px; padding-left: 2px; }
+  .brand svg { width: 27px; }
+  .actions button { width: 38px; }
+  .actions .search { width: 64px; gap: 4px; }
+  .timeline button { min-width: 79px; }
+}
+@media (max-height: 620px) and (min-width: 540px) {
+  main { grid-template-rows: 47px minmax(0, 1fr) 50px; }
+  .timeline small { display: none; }
+  .timeline button { gap: 0; }
+  .peg { margin: 0; transform: scaleY(.85); }
+  .masthead { display: flex; gap: 6px; padding: 0 8px; }
+  .masthead nav button { font-size: 14px; }
+  .brand span { display: none; }
+}
+@media (max-height: 620px) and (min-width: 540px) and (max-width: 735px) {
+  .brand { padding-left: 0; }
+  .actions .search span { display: none; }
+  .actions .search { width: 40px; border: 0; background: none; }
+}
+/* Fit the labels to the actual space between the masthead controls, even
+   with landscape cutouts. All five destinations stay in view. */
+@container atlas-nav (max-width: 478px) {
+  .masthead nav svg { display: none; }
+  .masthead nav button { font-size: 14px; flex: 1 0 auto; justify-content: center; }
+}
+@container atlas-nav (max-width: 339px) {
+  .masthead nav button { font-size: 13px; }
+}
+@media (max-height: 540px) and (min-width: 540px) {
+  main { --rail: min(43vw, 310px); }
+  .timeline button { min-width: 80px; }
+}
+@media (max-height: 620px) and (max-width: 539px) {
+  main { grid-template-rows: 82px minmax(0, 1fr) 49px; }
+  .masthead { grid-template-rows: 42px 40px; }
+  .brand { font-size: 16px; }
+  .brand svg { width: 27px; }
+  .actions button { height: 40px; }
+  .timeline small { display: none; }
+  .timeline button { gap: 0; }
+  .peg { margin: 0; }
+}
+@media (max-width: 539px) and (max-height: 560px) {
+  .stage { --sheet: min(48%, 190px); }
+}
+@media (max-width: 539px) and (max-height: 460px) {
+  /* Keep enough room to compose a note when the keyboard resizes the page. */
+  main:has(.itinerary .note-editor) { grid-template-rows: 0 minmax(0, 1fr) 0; }
+  main:has(.itinerary .note-editor) :is(.masthead, .chronology, .map-frame) { visibility: hidden; }
+  .stage:has(.note-editor) .itinerary { grid-area: 1 / 1 / -1 / -1; }
+}

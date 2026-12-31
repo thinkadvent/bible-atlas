@@ -1,0 +1,183 @@
+.tabernacle {
+  container: tabernacle / inline-size;
+  width: 100%;
+  max-width: 580px;
+  margin-inline: auto;
+}
+
+.tabernacle-plan {
+  --sand: #fbf2df;
+  --tent: #f7f6e9;
+  --curtain: #ad613d;
+  display: grid;
+  grid-template-columns: 22fr 18fr 22fr 18fr 20fr;
+  grid-template-rows: 40px 40px auto auto;
+  grid-template-areas:
+    "tent-inner tent-holy     bread-table court court"
+    "mercy-seat .             bread-table .     ."
+    "ark        incense-altar .           basin burnt-altar"
+    "veil       .             lampstand   north north";
+  align-items: center;
+  padding: 12px;
+  background: var(--sand);
+  border: 1px solid #a78652;
+  outline: 1px dashed #cbb083;
+  outline-offset: -5px;
+  color: var(--pine);
+  font: 700 clamp(13px, 3cqi, 15px)/1.4 var(--song);
+}
+
+/* The wall and the curtain share grid lines with their contents. */
+.tabernacle-plan .tent-outline,
+.tabernacle-plan .tent-partition {
+  position: relative;
+  align-self: stretch;
+  pointer-events: none;
+}
+.tabernacle-plan .tent-outline {
+  grid-area: 1 / 1 / -1 / 4;
+  background: var(--tent);
+  border: 3px double #537262;
+}
+.tabernacle-plan .tent-outline::after {
+  content: "";
+  position: absolute;
+  right: -3px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 38px;
+  width: 3px;
+  background: var(--sand);
+  border-block: 3px solid #537262;
+}
+.tabernacle-plan .tent-partition {
+  grid-area: 1 / 1 / -1 / 2;
+  margin: 3px 0 3px 3px;
+  background: #e9eee0;
+  border-right: 2px dashed var(--curtain);
+}
+.tabernacle-plan[data-selected="court"] { border-color: var(--rust); outline-color: var(--rust); }
+.tabernacle-plan[data-selected="tent-inner"] .tent-partition { background: #d5e5d6; }
+.tabernacle-plan[data-selected="tent-holy"] .tent-outline { background: #e3ebdf; }
+.tabernacle-plan[data-selected="veil"] { --curtain: #883619; }
+.tabernacle-plan[data-selected="mercy-seat"] .ark-lid { fill: #f0a351; stroke: var(--rust); }
+
+.tabernacle-plan button {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  min-width: 40px;
+  padding: 2px 0;
+  color: inherit;
+  font: inherit;
+  text-align: center;
+  border-radius: 4px;
+  touch-action: manipulation;
+}
+.tabernacle-plan button svg {
+  width: min(84%, clamp(45px, 11cqi, 58px));
+  height: auto;
+  color: #70471e;
+  stroke-width: 1.75;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.tabernacle-plan button span {
+  padding: 1px 4px;
+  border-radius: 3px;
+  overflow-wrap: anywhere;
+}
+.tabernacle-plan button[data-site="veil"] {
+  justify-self: end;
+  transform: translateX(50%);
+  color: var(--curtain);
+}
+.tabernacle-plan [data-site="veil"] span { background: var(--tent); }
+.tabernacle-plan [data-site="mercy-seat"] {
+  align-self: end;
+  color: #805627;
+}
+.tabernacle-plan [data-site="mercy-seat"]::after {
+  content: "";
+  position: absolute;
+  top: calc(50% + 12px);
+  height: 9px;
+  border-left: 1px solid #a5783b;
+}
+.tabernacle-plan [data-site="court"] span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.tabernacle-plan [data-site="court"] span::before,
+.tabernacle-plan [data-site="court"] span::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border: 1px solid currentColor;
+  transform: rotate(45deg);
+}
+.tabernacle-plan button:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.tabernacle-plan button[aria-pressed="true"] span {
+  background: #9c3f23;
+  color: #fffaf0;
+  text-decoration: none;
+}
+.tabernacle-plan button[aria-pressed="true"] svg { color: #903616; }
+.tabernacle-plan button:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: -3px;
+}
+.tabernacle-plan .tent-north {
+  grid-area: north;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 13px;
+  color: #745628;
+}
+.tabernacle-plan .tent-north svg { width: 36px; }
+
+/* Rotate the floor plan, not its labels. North is now to the right. */
+@container tabernacle (max-width: 399px) {
+  .tabernacle-plan {
+    grid-template-columns: 34fr 32fr 34fr;
+    grid-template-rows: 40px auto 40px minmax(22px, auto) 40px auto auto;
+    grid-template-areas:
+      "tent-inner mercy-seat    ."
+      ".          ark           veil"
+      "tent-holy  incense-altar ."
+      "lampstand  incense-altar bread-table"
+      "lampstand  .             bread-table"
+      "court      basin         north"
+      "court      burnt-altar   north";
+  }
+  .tabernacle-plan .tent-outline { grid-area: 1 / 1 / 6 / -1; }
+  .tabernacle-plan .tent-outline::after {
+    inset: auto auto -3px 50%;
+    transform: translateX(-50%);
+    width: 38px;
+    height: 3px;
+    border-block: 0;
+    border-inline: 3px solid #537262;
+  }
+  .tabernacle-plan .tent-partition {
+    grid-area: 1 / 1 / 3 / -1;
+    margin: 3px 3px 0;
+    border-right: none;
+    border-bottom: 2px dashed var(--curtain);
+  }
+  .tabernacle-plan button[data-site="veil"] {
+    align-self: end;
+    justify-self: center;
+    transform: translateY(50%);
+  }
+  .tabernacle-plan .tent-north {
+    flex-direction: row-reverse;
+    justify-content: center;
+  }
+  .tabernacle-plan .tent-north svg { transform: rotate(90deg); }
+}
